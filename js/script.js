@@ -63,7 +63,20 @@ document.addEventListener('DOMContentLoaded', () => {
         'images/meme14.jpg',
         'images/meme15.jpg',
         'images/meme16.jpg',
-        'images/meme17.jpg'
+        'images/meme17.jpg',
+        'images/meme18.jpg',
+        'images/meme19.jpg',
+        'images/meme20.jpg',
+        'images/meme21.jpg',
+        'images/meme22.jpg',
+        'images/meme23.jpg',
+        'images/meme24.jpg',
+        'images/meme25.jpg',
+        'images/meme26.jpg',
+        'images/meme27.jpg',
+        'images/meme28.jpg',
+        'images/meme29.jpg',
+        'images/meme30.jpg'
     ];
 
     // Инициализация
